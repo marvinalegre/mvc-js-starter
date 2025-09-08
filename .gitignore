@@ -2,3 +2,4 @@ _assets/
 node_modules/
 .env
 *.log
+dev.db*
