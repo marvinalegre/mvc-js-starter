@@ -1,0 +1,6 @@
+{
+  "watch": ["server.js", "app/", "config/", "public/javascripts/"],
+  "ext": "js hbs css",
+  "ignore": ["node_modules"],
+  "nodeArgs": ["--env-file=.env"]
+}

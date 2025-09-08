@@ -1,0 +1,9 @@
+{
+  "apps": [
+    {
+      "name": "mvc-js-starter",
+      "script": "server.js",
+      "node_args": "--env-file=.env"
+    }
+  ]
+}
